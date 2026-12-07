@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
-<title>Casey Calle // caiiese</title>
+<title>casey calle // caiiese</title>
 <style>
-  :root { --b: rgb(4, 72, 4); --p: rgb(253, 83, 227); --pw: 300px; }
+  :root { --b: #000000; --p: #ffffff; --pw: 300px; }
 
-  *, *::before, *::after { box-sizing: border-box; }
+  *, *::before, *::after { box-sizing: border-box; border-radius: 0; }
+  button, input, select, textarea { font-family: inherit; font-style: inherit; text-transform: inherit; }
   html, body { margin: 0; padding: 0; }
-  body { background: #000; font-family: 'VT323', Arial, sans-serif; font-size: 20px; line-height: 1.5; }
+  body { background: #000; font-family: "Times New Roman", Times, serif; font-style: italic; text-transform: lowercase; text-align: left; font-size: calc(20px - 1pt); line-height: 1.5; }
 
-  * { cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2220%22%20height%3D%2220%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpolygon%20points%3D%2216%2C3%2019.5%2C12.5%2030%2C12.5%2021.5%2C18.5%2024.5%2C28%2016%2C22%207.5%2C28%2010.5%2C18.5%202%2C12.5%2012.5%2C12.5%22%20fill%3D%22black%22%2F%3E%3C%2Fsvg%3E") 10 10, auto !important; }
+  * { cursor: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2232%22%20viewBox%3D%220%200%2024%2032%22%3E%3Cpath%20d%3D%22M314%20801Q300%20854%20291.0%20906.0Q282%20958%20282%201012Q282%201059%20288.5%201100.5Q295%201142%20307%201177Q320%201217%20341.0%201252.5Q362%201288%20385.5%201311.0Q409%201334%20427%201334Q451%201334%20493%201249Q514%201206%20524.0%201156.0Q534%201106%20534%201049Q534%20978%20515.0%20907.5Q496%20837%20459.5%20775.0Q423%20713%20372%20666L407%20498Q422%20500%20432.0%20501.0Q442%20502%20447%20502Q508%20502%20556.0%20467.5Q604%20433%20632.5%20377.0Q661%20321%20661%20254Q661%20177%20621.5%20115.5Q582%2054%20503%2025Q508%208%20532%20-117Q538%20-147%20541.0%20-164.5Q544%20-182%20545.0%20-195.0Q546%20-208%20546%20-225Q546%20-275%20521.5%20-314.5Q497%20-354%20455.5%20-376.0Q414%20-398%20363%20-398Q311%20-398%20271.0%20-378.5Q231%20-359%20208.0%20-324.5Q185%20-290%20185%20-245Q185%20-197%20211.5%20-165.0Q238%20-133%20287%20-133Q329%20-133%20355.5%20-163.5Q382%20-194%20382%20-236Q382%20-272%20357.0%20-299.0Q332%20-326%20292%20-326H282Q308%20-365%20364%20-365Q433%20-365%20472.0%20-320.0Q511%20-275%20511%20-205Q511%20-188%20507.0%20-159.5Q503%20-131%20493%20-91Q483%20-51%20477.5%20-25.0Q472%201%20470%2012Q436%202%20390%202Q304%202%20222%2052Q142%20102%2096.0%20184.0Q50%20266%2050%20361Q50%20451%2091%20530Q132%20609%20192.5%20675.0Q253%20741%20314%20801ZM341%20826Q364%20838%20390.0%20870.5Q416%20903%20440.0%20945.0Q464%20987%20479.0%201029.5Q494%201072%20494%201106Q494%201142%20483.0%201163.0Q472%201184%20445%201184Q421%201184%20398.5%201162.0Q376%201140%20358.5%201103.5Q341%201067%20331.0%201022.0Q321%20977%20321%20930Q321%20898%20327.5%20872.0Q334%20846%20341%20826ZM398%20379Q371%20373%20347.0%20353.5Q323%20334%20308.5%20306.5Q294%20279%20294%20248Q294%20223%20307.0%20196.5Q320%20170%20339%20154Q352%20142%20365%20136Q380%20129%20380%20123Q380%20120%20370%20117Q332%20126%20301.5%20151.0Q271%20176%20253.5%20211.5Q236%20247%20236%20287Q236%20330%20253.5%20370.0Q271%20410%20302.5%20442.0Q334%20474%20374%20490L345%20641Q229%20547%20174.5%20456.5Q120%20366%20120%20277Q120%20212%20154.0%20156.0Q188%20100%20247.0%2065.5Q306%2031%20380%2031Q400%2031%20420.5%2035.0Q441%2039%20464%2045ZM495%2055Q593%2097%20593%20227Q593%20270%20571.0%20305.5Q549%20341%20512.0%20362.0Q475%20383%20429%20383Z%22%20transform%3D%22translate%286.25289%2023.56582%29%20scale%280.0161663%20-0.0161663%29%22%20fill%3D%22black%22%20stroke%3D%22white%22%20stroke-width%3D%221.2%22%20vector-effect%3D%22non-scaling-stroke%22%20paint-order%3D%22stroke%20fill%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E") 12 12, auto !important; }
+  .clef-trail { background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2232%22%20viewBox%3D%220%200%2024%2032%22%3E%3Cpath%20d%3D%22M314%20801Q300%20854%20291.0%20906.0Q282%20958%20282%201012Q282%201059%20288.5%201100.5Q295%201142%20307%201177Q320%201217%20341.0%201252.5Q362%201288%20385.5%201311.0Q409%201334%20427%201334Q451%201334%20493%201249Q514%201206%20524.0%201156.0Q534%201106%20534%201049Q534%20978%20515.0%20907.5Q496%20837%20459.5%20775.0Q423%20713%20372%20666L407%20498Q422%20500%20432.0%20501.0Q442%20502%20447%20502Q508%20502%20556.0%20467.5Q604%20433%20632.5%20377.0Q661%20321%20661%20254Q661%20177%20621.5%20115.5Q582%2054%20503%2025Q508%208%20532%20-117Q538%20-147%20541.0%20-164.5Q544%20-182%20545.0%20-195.0Q546%20-208%20546%20-225Q546%20-275%20521.5%20-314.5Q497%20-354%20455.5%20-376.0Q414%20-398%20363%20-398Q311%20-398%20271.0%20-378.5Q231%20-359%20208.0%20-324.5Q185%20-290%20185%20-245Q185%20-197%20211.5%20-165.0Q238%20-133%20287%20-133Q329%20-133%20355.5%20-163.5Q382%20-194%20382%20-236Q382%20-272%20357.0%20-299.0Q332%20-326%20292%20-326H282Q308%20-365%20364%20-365Q433%20-365%20472.0%20-320.0Q511%20-275%20511%20-205Q511%20-188%20507.0%20-159.5Q503%20-131%20493%20-91Q483%20-51%20477.5%20-25.0Q472%201%20470%2012Q436%202%20390%202Q304%202%20222%2052Q142%20102%2096.0%20184.0Q50%20266%2050%20361Q50%20451%2091%20530Q132%20609%20192.5%20675.0Q253%20741%20314%20801ZM341%20826Q364%20838%20390.0%20870.5Q416%20903%20440.0%20945.0Q464%20987%20479.0%201029.5Q494%201072%20494%201106Q494%201142%20483.0%201163.0Q472%201184%20445%201184Q421%201184%20398.5%201162.0Q376%201140%20358.5%201103.5Q341%201067%20331.0%201022.0Q321%20977%20321%20930Q321%20898%20327.5%20872.0Q334%20846%20341%20826ZM398%20379Q371%20373%20347.0%20353.5Q323%20334%20308.5%20306.5Q294%20279%20294%20248Q294%20223%20307.0%20196.5Q320%20170%20339%20154Q352%20142%20365%20136Q380%20129%20380%20123Q380%20120%20370%20117Q332%20126%20301.5%20151.0Q271%20176%20253.5%20211.5Q236%20247%20236%20287Q236%20330%20253.5%20370.0Q271%20410%20302.5%20442.0Q334%20474%20374%20490L345%20641Q229%20547%20174.5%20456.5Q120%20366%20120%20277Q120%20212%20154.0%20156.0Q188%20100%20247.0%2065.5Q306%2031%20380%2031Q400%2031%20420.5%2035.0Q441%2039%20464%2045ZM495%2055Q593%2097%20593%20227Q593%20270%20571.0%20305.5Q549%20341%20512.0%20362.0Q475%20383%20429%20383Z%22%20transform%3D%22translate%286.25289%2023.56582%29%20scale%280.0161663%20-0.0161663%29%22%20fill%3D%22black%22%20stroke%3D%22white%22%20stroke-width%3D%221.2%22%20vector-effect%3D%22non-scaling-stroke%22%20paint-order%3D%22stroke%20fill%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E") center / contain no-repeat; }
 
   #space { position: fixed; inset: 0; z-index: 0; }
 
@@ -25,129 +26,44 @@
   }
   #intro.gone { display: none; }
 
-  /* ── page grows from a dot ── */
+  /* The white page unrolls downward after clicking the starfield. */
   #page {
     position: relative; z-index: 2;
-    background: var(--p);
-    max-width: 860px;
-    margin: 30px auto 40px;
-    padding: 20px;
-    border-radius: 8px;
-    box-shadow: 0 0 60px rgba(253,117,233,0.4), 0 0 20px rgba(0,0,0,0.8);
-    isolation: isolate;
-    clip-path: circle(0% at 50% 50%);
-    transition: clip-path 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    background: #fff; max-width: 860px;
+    width: calc(100% - 40px); margin: 30px auto 40px; padding: 20px;
+    box-shadow: 0 0 60px rgba(255,255,255,.4), 0 0 20px rgba(0,0,0,.8);
+    isolation: isolate; visibility: hidden;
   }
-  #page.visible {
-    clip-path: circle(150% at 50% 50%);
-  }
-
-  #nav { margin: 0 0 16px; display: flex; gap: 4px; flex-wrap: wrap; justify-content: center; }
-  #bio-photo { opacity: 0; }
-  #bio-photo.visible { opacity: 1; }
-  .nav-btn { background: none; border: none; color: var(--b); font-family: 'VT323', sans-serif; font-size: 21px; padding: 1px 12px; opacity: 0; }
-  .nav-btn.visible { opacity: 1; }
-  .nav-btn:hover, .nav-btn.active { background: var(--b); color: #fff; border: none; }
-
-  .section { display: none; }
-  .section.active { display: block; }
-
-  h1, h2 {
-    color: transparent; background: transparent;
-    /* border-bottom: 3px solid #000; */
-    font-family: 'VT323', sans-serif; font-weight: 900;
-    margin: 0 0 10px; padding: 0 8px; line-height: 1.1;
-    font-size: 2em; text-align: center;
-  }
-  h1 { font-size: 2.6em; }
-  h2 { margin-top: 20px; }
-  h3 { color: #000; font-family: 'VT323', sans-serif; font-size: 22px; margin: 0 0 2px; }
-
-  p { color: #000; margin: 0 0 6px; }
+  #page.visible { visibility: visible; }
+  #page.unrolling { clip-path: inset(0 0 100% 0); }
+  #page.unrolling .reveal-waiting { visibility: hidden; }
+  h1 { font-size: calc(52px - 1pt); font-weight: normal; line-height: 1.1; margin: 0 0 10px; }
+  p { margin: 0 0 6px; }
   a { color: #000; }
-  img { display: block; max-width: 500px; width: 100%; margin: 8px 0; border: 2px solid var(--b)}
-
-  #currently {
-    position: fixed;
-    bottom: 0; left: 0; right: 0;
-    z-index: 100;
-    background: var(--b);
-    color: var(--p);
-    font-family: 'VT323', sans-serif;
-    font-size: 22px;
-    line-height: 1;
-    padding: 6px 0;
-    overflow: hidden;
-    white-space: nowrap;
-  }
-  #currently-track {
-    display: inline-flex;
-    will-change: transform;
-  }
-  .currently-copy {
-    display: inline-block;
-    padding-right: 80px; /* gap between repetitions */
-  }
-
-  #sort-bar { margin: 6px 0 10px; font-size: 18px; text-align: right; }
-  .sort-btn { background: none; border: 2px solid var(--b); font-family: 'VT323', sans-serif; font-size: 17px; padding: 1px 8px; margin-left: 4px; }
-  .sort-btn:hover, .sort-btn.active { background: var(--b); color: #fff; }
-
-  .entries { margin-top: 6px; columns: 2; column-gap: 16px; }
-  .entry {
-    break-inside: avoid;
-    margin-bottom: 14px;
-    border: 2px solid var(--b);
-    padding: 10px 12px 12px;
-    background: rgba(255,255,255,0.15);
-  }
-  .entry-date { font-size: 15px; color: #555; margin-bottom: 2px; }
-
-  @media (max-width: 540px) {
-    .entries { columns: 1; }
-  }
-
-  .link-btn { display: inline-block; background: var(--p); color: var(--b); border: 2px solid var(--b); padding: 3px 14px; margin-top: 6px; font-family: 'VT323', sans-serif; font-size: 20px; text-decoration: none; }
-  .link-btn:hover { background: var(--b); color: #fff; }
-
-  video { display: block; width: 100%; max-width: var(--pw); margin: 8px 0 0; }
-  .player { background: var(--p); border: 2px solid var(--b); padding: 5px 10px; width: 100%; max-width: var(--pw); margin: 8px 0 0; }
-  .vplayer video { margin: 0 0 5px; border-bottom: 2px solid var(--b); }
-  .controls { display: flex; align-items: center; gap: 8px; }
-  .player button { background: none; border: 2px solid var(--b); color: var(--b); font-size: 14px; width: 26px; height: 26px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
-  .player button:hover { background: var(--b); color: #fff; }
-  .bar-wrap { flex: 1; height: 4px; background: rgba(90,20,50,0.2); }
-  .bar-fill { height: 100%; background: var(--b); width: 0%; pointer-events: none; }
-  .player .time { color: var(--b); font-size: 15px; flex-shrink: 0; min-width: 36px; text-align: right; }
-
-  .blog-entry { margin-bottom: 12px; border-bottom: 2px solid rgba(90,20,50,0.2); padding-bottom: 12px; }
-  .blog-entry:last-child { border-bottom: none; }
-  .blog-header { display: flex; align-items: baseline; gap: 12px; user-select: none; }
-  .blog-header:hover .blog-title { text-decoration: underline; }
-  .blog-title { font-family: 'VT323', sans-serif; font-size: 21px; color: #000; margin: 0; }
-  .blog-date { font-size: 15px; color: #555; flex-shrink: 0; }
-  .blog-arrow { font-size: 16px; color: var(--b); margin-left: auto; flex-shrink: 0; }
-  .blog-body { display: none; margin-top: 8px; }
-  .blog-body.open { display: block; }
-
-  .links-list { list-style: none; padding: 0; margin: 8px 0 16px; }
+  #gallery { columns: 2; column-gap: 16px; margin: 12px 0 24px; }
+  .tile { break-inside: avoid; margin: 0 0 16px; display: inline-block; width: 100%; vertical-align: top; }
+  .tile-visual { position: relative; border: 1px solid #000; overflow: hidden; background: #fff; }
+  .tile-media img, .tile-media video { display: block; width: 100%; height: auto; margin: 0; }
+  .tile-media > * + * { border-top: 1px solid #000; }
+  .placeholder { aspect-ratio: 4 / 3; display: flex; align-items: flex-end; padding: 8px; font-size: 12px; color: #555; }
+  .tile-description { position: absolute; inset: 0; background: #fff; padding: 12px; overflow: auto; display: none; }
+  .tile.open .tile-description { display: block; }
+  .tile-description a { display: inline-block; margin-top: 6px; }
+  .tile-caption { font-size: calc(15px - 1pt); line-height: 1.3; margin: 3px 0 0; color: #000; }
+  .tile-progress { display: block; width: 100%; margin: 0; height: 10px; appearance: none; -webkit-appearance: none; background: transparent; --progress: 0%; }
+  .tile-progress::-webkit-slider-runnable-track { height: 3px; background: linear-gradient(to right,#000 var(--progress),#ddd var(--progress)); }
+  .tile-progress::-webkit-slider-thumb { appearance: none; -webkit-appearance: none; width: 6px; height: 7px; background: #000; margin-top: -2px; border: 0; }
+  .tile-progress::-moz-range-track { height: 3px; background: #ddd; }
+  .tile-progress::-moz-range-progress { height: 3px; background: #000; }
+  .tile-progress::-moz-range-thumb { width: 6px; height: 7px; background: #000; border: 0; border-radius: 0; }
+  .tile-progress:disabled { opacity: .45; }
+  .tile-visual:focus-visible, .tile-progress:focus-visible { outline: 1px dashed #000; outline-offset: 3px; }
+  .links-list { list-style: none; margin: 8px 0 0; padding: 0; }
   .links-list li { margin-bottom: 4px; }
-  .links-list a { color: #000; font-size: 20px; }
-
-  #speaker-btn {
-    position: fixed;
-    bottom: 46px;
-    right: 16px;
-    z-index: 200;
-    background: var(--p);
-    border: 2px solid var(--b);
-    color: var(--b);
-    font-size: 20px;
-    width: 36px; height: 36px;
-    display: flex; align-items: center; justify-content: center;
-    transition: background 0.2s;
-  }
-  #speaker-btn:hover { background: var(--b); color: var(--p); }
+  #currently { position: fixed; bottom: 0; left: 0; right: 0; z-index: 100; background: #000; color: #fff; font-size: 10px; line-height: 1; padding: 1px 0; overflow: hidden; white-space: nowrap; pointer-events: none; }
+  #currently-track { display: inline-flex; will-change: transform; }
+  .currently-copy { display: inline-block; padding-right: 80px; }
+  @media (max-width: 540px) { #gallery { columns: 1; } #page { width: calc(100% - 20px); padding: 12px; } }
 </style>
 </head>
 <body>
@@ -159,30 +75,24 @@
 
 <!-- ===================== YOUR CONTENT ===================== -->
 <script>
-const TITLE     = "★ caiiese ★";
+const TITLE     = "caiiese";
 const CURRENTLY = "technikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunst";
 
-<<<<<<< HEAD
 const BIO_INTRO = `hola, welcome. here you will find notable projects i am involved in.`;
-=======
-const BIO_INTRO = `Hola, welcome. Here you will find all the info you need to know about my creative endeavours and all the notable projects I am involved in.`;
->>>>>>> ad2a7e46877c040921236cc3f2043afde98568b3
-const BIO_PHOTO = "bioPic2.jpg";
-const BIO_TEXT  = `Casey Calle was born on the 4th of September 2003 in Zurich. They spent their early childhood in Madrid and later moved to Zurich, where they grew up and went to the Kantonsschule Stadelhofen. After that they dove into the world of live sound, mixing, sound designing and producing. Today, besides working as a freelance sound engineer, they are studying Sound Arts at the Hochschule der Künste in Bern.`;
-const BIO_CV = "CVforWebsite.pdf"; // filename of your CV
-  
+// Add projects below. Optional cover: "your-cover.jpg" for audio/link tiles.
+// For several audio files, list them in media in playback order.
 const PORTFOLIO = [
-  { type:"video", title:"I NEED SOME PATIENCE", date:"2026", description:"a performance, for à suivre #48. live vocals over audiovisual composition.", file:"I NEED SOME PATIENCE perf dok.mov" },
-  { type:"image", title:"MiMiC", date:"2026", description:"a homemade controller, to use midi while holding a mic. 3d print and esp32-c3.", file:"MiMiCpic.jpeg" },
-  { type:"image", title:"Instrument 16", date:"2025", description:"a homemade instrument, for à suivre #46. MAXMSP and arduino.", file:"Instrument16_pic.JPG" },
-  { title:"cas+cas", date:"2025", description:"a free improvisation with Cassandra Schurtenberger, for à suivre #47. live vocals and electronics.", 
+  { type:"video", title:"i need some patience", date:"2026", description:"a performance, for à suivre #48. live vocals over audiovisual composition.", file:"I NEED SOME PATIENCE perf dok.mov" },
+  { type:"image", title:"mimic", date:"2026", description:"a homemade controller, to use midi while holding a mic. 3d print and esp32-c3.", file:"MiMiCpic.jpeg" },
+  { type:"image", title:"instrument 16", date:"2025", description:"a homemade instrument, for à suivre #46. maxmsp and arduino.", file:"Instrument16_pic.JPG" },
+  { title:"cas+cas", date:"2025", description:"a free improvisation with cassandra schurtenberger, for à suivre #47. live vocals and electronics.", 
           media:[
             { type:"image", file:"cascasPic.jpeg" },
             { type:"audio",  file:"cascasConcertAudio.m4a" },
             { type:"audio",  file:"cascasJamArchipel.m4a" },
             ]},
-  { type:"audio", title:"Holderidai", date:"2026", description:"hörspiel in kollaboration mit HKB theater, HKB literarisches schreiben und SRF. music."},
-  { title:"Female Music Special", date:"2024", description:"new sound design, for SRF Virus. vocals by Lynn Spira, everything else by me.", 
+  { type:"audio", cover:"", title:"holderidai", date:"2026", description:"hörspiel in kollaboration mit hkb theater, hkb literarisches schreiben und srf. music."},
+  { cover:"", title:"female music special", date:"2024", description:"new sound design, for srf virus. vocals by lynn spira, everything else by me.", 
           media:[
             { type:"audio",  file:"Female Music Special 2024 OPENER 1 new copy.wav" },
             { type:"audio",  file:"Female Music Special 2024 OPENER 2 new copy.wav" },
@@ -190,221 +100,225 @@ const PORTFOLIO = [
             { type:"audio",  file:"Female Music Special 2024droppe333 copy.mp3" },
             { type:"audio",  file:"Female Music Special 2024dropper111 copy.mp3" },
             ]},
-  { title:"caiiese.live", date:"2026", description:"this website's front- and back end." },
-  { type:"link", title:"Sound Memory", date:"2024", description:"a way to pass the time, for fun. made with scratch.", url:"https://scratch.mit.edu/projects/977123436", title:"Sound Memory" },
+  { cover:"", title:"caiiese.live", date:"2026", description:"this website's front- and back end." },
+  { type:"link", cover:"", title:"sound memory", date:"2024", description:"a way to pass the time, for fun. made with scratch.", url:"https://scratch.mit.edu/projects/977123436", title:"sound memory" },
   // Single:  { type:"audio/video/image/link", title:"", date:"2025", description:"", file:"" }
   // Multi:   { title:"", date:"2025", description:"", media:[
   //             { type:"image", file:"photo.jpg" },
-  //             { type:"link",  url:"https://...", title:"Label" },
+  //             { type:"link",  url:"https://...", title:"label" },
   //           ]}
 ];
 
 const LINKS = [
-  { label:"Instagram",  url:"https://www.instagram.com/caiiese/" },
-  { label:"Soundcloud", url:"https://on.soundcloud.com/5AxJfTRfkhQkzVev7" },
-  { label:"Bandcamp",   url:"" },
-  { label:"Youtube",    url:"" },
-  { label:"Spotify",    url:"" },
+  { label:"instagram",  url:"https://www.instagram.com/caiiese/" },
+  { label:"soundcloud", url:"https://on.soundcloud.com/5AxJfTRfkhQkzVev7" },
+  { label:"bandcamp",   url:"" },
+  { label:"youtube",    url:"" },
+  { label:"spotify",    url:"" },
 ];
 
-const LINKS_NOTE   = "You can usually find me under @caiiese on social media:";
+const LINKS_NOTE   = "you can usually find me under @caiiese on social media:";
 const EMAIL        = "caseycalleaxius@gmail.com";
-const CONTACT_NOTE = "...or just send me a DM on instagram=)";
+const FOOTER_NOTE = "...or just send me a dm on instagram=)";
 </script>
 <!-- =================== END OF YOUR CONTENT =================== -->
 
 <script>
-  // ── helpers ──────────────────────────────────────────────────
   const $ = id => document.getElementById(id);
-  document.title = TITLE.replace(/[★\s]+/g, ' ').trim();
+  const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  document.title = TITLE.toLowerCase();
 
-  const audioHTML = f => `<div class="player" data-src="${f}"><div class="controls"><button class="play-btn">▶</button><div class="bar-wrap"><div class="bar-fill"></div></div><span class="time">0:00</span></div></div>`;
-  const videoHTML = f => `<div class="player vplayer" data-src="${f}"><video><source src="${f}"></video><div class="controls"><button class="play-btn">▶</button><div class="bar-wrap"><div class="bar-fill"></div></div><span class="time">0:00</span><button class="fullscreen-btn" title="fullscreen">⛶</button></div></div>`;
-
-  function mediaHTML(m, fallbackTitle) {
-    if (m.type === 'audio') return audioHTML(m.file);
-    if (m.type === 'video') return videoHTML(m.file);
-    if (m.type === 'image') return `<img src="${m.file}" alt="${m.title || fallbackTitle || ''}">`;
-    if (m.type === 'link')  return `<a class="link-btn" href="${m.url}" target="_blank">→ ${m.title || m.url}</a>`;
-    return '';
+  // All project sound is routed through individual gains; no background music.
+  const FADE_SECONDS = 0.0001; // 0.1 milliseconds; change to 0.005 for 5 ms
+  let soundContext = null, audible = null;
+  const states = [];
+  function unlockSound() {
+    const AudioAPI = window.AudioContext || window.webkitAudioContext;
+    if (!soundContext && AudioAPI) {
+      try { soundContext = new AudioAPI(); } catch (_) {}
+    }
+    if (soundContext?.state !== 'running') soundContext?.resume().catch(console.warn);
+  }
+  function route(state) {
+    if (state.gain || !soundContext) return;
+    state.gain = soundContext.createGain();
+    state.gain.gain.value = 0;
+    state.gain.connect(soundContext.destination);
+    for (const media of state.elements) {
+      soundContext.createMediaElementSource(media).connect(state.gain);
+      // The Web Audio gain now handles mute, leaving playback uninterrupted.
+      media.muted = false;
+    }
+  }
+  function fade(state, target, startDelay = 0) {
+    if (!state) return;
+    if (!state.gain) {
+      if (!soundContext) state.elements.forEach(m => { m.muted = !target; });
+      return;
+    }
+    const g = state.gain.gain, t = soundContext.currentTime;
+    if (g.cancelAndHoldAtTime) g.cancelAndHoldAtTime(t);
+    else { const v = g.value; g.cancelScheduledValues(t); g.setValueAtTime(v,t); }
+    if (startDelay) g.setValueAtTime(g.value,t+startDelay);
+    g.linearRampToValueAtTime(target,t+startDelay+FADE_SECONDS);
+  }
+  function focusSound(state) {
+    unlockSound();
+    const previous = audible;
+    if (previous && previous !== state) {
+      fade(previous,0);
+      previous.tile.classList.remove('audible');
+    }
+    route(state);
+    audible = state;
+    state.tile.classList.add('audible');
+    fade(state,1,previous && previous !== state ? FADE_SECONDS : 0);
+  }
+  function safePlay(media) { media.play().catch(err => console.warn('media playback:',err)); }
+  function toggleDescription(state) {
+    const open = state.tile.classList.toggle('open');
+    state.visual.setAttribute('aria-expanded',String(open));
   }
 
-  function entryHTML(e) {
-    const items = e.media || [e];
-    return `<div class="entry">
-      ${e.date        ? `<div class="entry-date">${e.date}</div>` : ''}
-      ${e.title       ? `<h3>${e.title}</h3>` : ''}
-      ${e.description ? `<p>${e.description}</p>` : ''}
-      ${items.map(m => mediaHTML(m, e.title)).join('')}
-    </div>`;
-  }
+  const items = [...PORTFOLIO].sort((a,b) => (b.date||'').localeCompare(a.date||''));
+  $('page').insertAdjacentHTML('beforeend', `
+    <h1>${escapeHTML(TITLE)}</h1>
+    <p>${escapeHTML(BIO_INTRO)}</p>
+    <div id="gallery"></div>
+    <footer>
+      <p>e-mail: <a href="mailto:${escapeHTML(EMAIL)}">${escapeHTML(EMAIL)}</a></p>
+      <p>${escapeHTML(FOOTER_NOTE)}</p>
+      <p>${escapeHTML(LINKS_NOTE)}</p>
+      <ul class="links-list">${LINKS.filter(l=>l.url).map(l=>`<li><a href="${escapeHTML(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(l.label)}</a></li>`).join('')}</ul>
+    </footer>`);
 
-  // ── players ──────────────────────────────────────────────────
-  const fmt = s => isFinite(s) ? `${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,'0')}` : '0:00';
-
-  function initPlayers() {
-    document.querySelectorAll('.player:not([data-init])').forEach(p => {
-      p.dataset.init = '1';
-      const isVid = p.classList.contains('vplayer');
-      const m = isVid ? p.querySelector('video') : Object.assign(new Audio(), {src: p.dataset.src});
-      const btn  = p.querySelector('.play-btn'),
-            fill = p.querySelector('.bar-fill'),
-            bar  = p.querySelector('.bar-wrap'),
-            time = p.querySelector('.time'),
-            fs   = p.querySelector('.fullscreen-btn');
-      btn.onclick = () => {
-        document.querySelectorAll('.player').forEach(o => {
-          if (o !== p && o._m && !o._m.paused) { o._m.pause(); o.querySelector('.play-btn').textContent = '▶'; }
-        });
-        m.paused ? m.play() : m.pause();
-      };
-      m.onplay       = () => btn.textContent = '▐▐';
-      m.onpause      = () => btn.textContent = '▶';
-      m.onended      = () => { btn.textContent='▶'; fill.style.width='0%'; time.textContent='0:00'; m.currentTime=0; };
-      m.ontimeupdate = () => { fill.style.width = (m.duration ? m.currentTime/m.duration*100 : 0) + '%'; time.textContent = fmt(m.currentTime); };
-      bar.onclick    = ev => { if (m.duration) m.currentTime = (ev.offsetX / bar.offsetWidth) * m.duration; };
-      if (fs) fs.onclick = () => m.requestFullscreen?.();
-      p._m = m;
+  for (const project of items) {
+    const media = project.media || [project];
+    const audioFiles = media.filter(m=>m.type==='audio' && m.file);
+    const visuals = media.filter(m=>['image','video'].includes(m.type) && m.file);
+    const links = media.filter(m=>m.type==='link' && m.url);
+    const tile = document.createElement('article'); tile.className='tile';
+    const description = escapeHTML(project.description).replace(/\n/g,'<br>');
+    let visualHTML = visuals.map(m=>m.type==='image'
+      ? `<img src="${escapeHTML(m.file)}" alt="${escapeHTML(project.title)}">`
+      : `<video src="${escapeHTML(m.file)}" autoplay muted loop playsinline preload="auto"></video>`).join('');
+    if (!visualHTML && project.cover) visualHTML = `<img src="${escapeHTML(project.cover)}" alt="${escapeHTML(project.title)}">`;
+    if (!visualHTML) visualHTML = `<div class="placeholder">${audioFiles.length?'audio':links.length?'link':'project'}</div>`;
+    tile.innerHTML = `<div class="tile-visual" tabindex="0" aria-label="${escapeHTML(project.title)}" aria-expanded="false">
+      <div class="tile-media">${visualHTML}</div>
+      <div class="tile-description"><p>${description}</p>${links.map(m=>`<a href="${escapeHTML(m.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(m.title || 'open link')} ↗</a>`).join('')}</div>
+      </div>${audioFiles.length ? '<input class="tile-progress" type="range" min="0" max="1" step="any" value="0" aria-label="seek across audio playlist" disabled>' : ''}
+      <p class="tile-caption">${escapeHTML(project.title)}${project.date ? ', '+escapeHTML(project.date) : ''}</p>`;
+    $('gallery').append(tile);
+    const visual = tile.querySelector('.tile-visual');
+    const videos = [...tile.querySelectorAll('video')];
+    const tracks = audioFiles.map(m=>{ const a=new Audio(); a.preload='metadata'; a.src=m.file; a.muted=true; return a; });
+    const bar = tile.querySelector('.tile-progress');
+    const state = {tile,visual,videos,tracks,elements:[...videos,...tracks],gain:null,index:0,started:false,finished:false};
+    states.push(state);
+    const durations = () => tracks.map(a=>Number.isFinite(a.duration) && a.duration>0 ? a.duration : 0);
+    const total = () => durations().reduce((a,b)=>a+b,0);
+    function updateBar() {
+      if (!bar) return;
+      const d=durations(), length=total();
+      bar.disabled = !d.every(n=>n>0);
+      bar.max = length || 1;
+      const time = state.finished ? length : d.slice(0,state.index).reduce((a,b)=>a+b,0)+(tracks[state.index]?.currentTime||0);
+      bar.value = Math.min(time,length);
+      bar.style.setProperty('--progress',`${length ? 100*time/length : 0}%`);
+    }
+    tracks.forEach((a,i)=>{
+      ['loadedmetadata','durationchange','timeupdate'].forEach(event=>a.addEventListener(event,updateBar));
+      a.addEventListener('ended',()=>{
+        if (i!==state.index) return;
+        if (i+1<tracks.length) {
+          state.index=i+1;
+          tracks[state.index].currentTime=0;
+          safePlay(tracks[state.index]);
+        } else {
+          state.finished=true;
+          if (!videos.length && audible===state) { fade(state,0); audible=null; tile.classList.remove('audible'); }
+        }
+        updateBar();
+      });
     });
-  }
-
-  // ── portfolio ─────────────────────────────────────────────────
-  function renderPortfolio() {
-    const items = [...PORTFOLIO].sort((a, b) => (b.date||'').localeCompare(a.date||''));
-    $('entries').innerHTML = items.map(entryHTML).join('');
-    initPlayers();
-  }
-
-  // ── nav ───────────────────────────────────────────────────────
-  window.showSection = id => {
-    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
-    document.querySelectorAll('.nav-btn').forEach(b => {
-      b.classList.toggle('active', b.dataset.sec === id);
-      b.classList.add('visible');
+    if (bar) bar.addEventListener('input',()=>{
+      const d=durations(); let offset=Number(bar.value), i=0;
+      while(i<d.length-1 && offset>=d[i]) {offset-=d[i];i++;}
+      const wasPlaying=state.started && !state.finished;
+      if(i!==state.index) tracks[state.index].pause();
+      state.index=i; state.finished=false;
+      tracks[i].currentTime=Math.min(offset,d[i]);
+      if(wasPlaying) safePlay(tracks[i]);
+      updateBar();
     });
-    $('sec-' + id).classList.add('active');
-    if (id === 'portfolio') renderPortfolio();
-    window.scrollTo(0, 0);
-    typewrite(document.querySelector('h1'));
-    if (window.bgAudioSetSection) bgAudioSetSection(id);
-  };
-
-  // ── build page ────────────────────────────────────────────────
-  const linksHTML = LINKS.filter(l => l.url).map(l =>
-    `<li><a href="${l.url}" target="_blank">${l.label}</a></li>`
-  ).join('');
-
-  document.getElementById('page').insertAdjacentHTML('beforeend', `
-    <h1 id="top">${TITLE}</h1>
-    <div id="nav">
-      <button class="nav-btn active" data-sec="home"      onclick="showSection('home')">home</button>
-      <button class="nav-btn"        data-sec="portfolio" onclick="showSection('portfolio')">not home</button>
-      <button class="nav-btn"        data-sec="kontakt"   onclick="showSection('kontakt')">contact</button>
-    </div>
-
-    <div class="section active" id="sec-home">
-      <p id="bio-intro"></p>
-      ${BIO_PHOTO ? `<img id="bio-photo" src="${BIO_PHOTO}" alt="photo">` : ''}
-      <p id="bio-text"></p>
-    </div>
-
-    <div class="section" id="sec-portfolio">
-      <div class="entries" id="entries"></div>
-    </div>
-
-    <div class="section" id="sec-kontakt">
-      <p>E-Mail: <a href="mailto:${EMAIL}">${EMAIL}</a></p>
-      <p>${CONTACT_NOTE}</p>
-      <p>${LINKS_NOTE}</p>
-      <ul class="links-list">${linksHTML}</ul>
-    </div>
-  `);
+    function activate() {
+      if (state.elements.length && (audible!==state || state.finished || !state.started)) {
+        focusSound(state);
+        videos.forEach(safePlay);
+        if(tracks.length) {
+          if(state.finished) { state.index=0; tracks[0].currentTime=0; state.finished=false; }
+          safePlay(tracks[state.index]);
+        }
+        state.started=true;
+      } else toggleDescription(state);
+    }
+    visual.addEventListener('click',e=>{if(!e.target.closest('a')) activate();});
+    visual.addEventListener('keydown',e=>{if(e.target===visual && ['Enter',' '].includes(e.key)){e.preventDefault();activate();}});
+    updateBar();
+  }
 
   if (CURRENTLY) {
-    document.body.insertAdjacentHTML('beforeend',
-      `<div id="currently"><div id="currently-track">
-        <span class="currently-copy">${CURRENTLY}</span>
-        <span class="currently-copy">${CURRENTLY}</span>
-      </div></div>`
-    );
-    const track = document.getElementById('currently-track');
-    const copy  = track.querySelector('.currently-copy');
-    let pos = 0;
-    function tickerLoop() {
-      pos -= 1.2;
-      if (pos <= -copy.offsetWidth) pos += copy.offsetWidth;
-      track.style.transform = `translateX(${pos}px)`;
-      requestAnimationFrame(tickerLoop);
-    }
+    document.body.insertAdjacentHTML('beforeend',`<div id="currently"><div id="currently-track"><span class="currently-copy">${escapeHTML(CURRENTLY)}</span><span class="currently-copy">${escapeHTML(CURRENTLY)}</span></div></div>`);
+    const track=$('currently-track'), copy=track.firstElementChild; let pos=0;
+    function tickerLoop(){pos-=1.2;if(pos<=-copy.offsetWidth)pos+=copy.offsetWidth;track.style.transform=`translateX(${pos}px)`;requestAnimationFrame(tickerLoop);}
     tickerLoop();
   }
-
-  // ── typewriter (h1/h2) ────────────────────────────────────────
-  window.typewrite = function(el, onDone) {
-    const txt = el.dataset.txt || el.textContent;
-    el.dataset.txt = txt;
-    el.innerHTML = txt.split('').map(c =>
-      c === '★' ? `<span style="color:#000">★</span>` : `<span style="color:transparent">${c}</span>`
-    ).join('');
-    if (el._tw) clearInterval(el._tw);
-    const spans = [...el.querySelectorAll('span')].filter(s => s.textContent !== '★');
-    let c = 0;
-    el._tw = setInterval(() => {
-      spans[c].style.color = '#000';
-      if (++c >= spans.length) { clearInterval(el._tw); onDone?.(); }
-    }, 50);
-  };
-
-  // ── typewriter (body paragraphs, 2 chars/tick) ────────────────
-  function typewriteP(el, text, onDone) {
-    el.textContent = '';
-    let i = 0;
-    const iv = setInterval(() => {
-      el.textContent += text.slice(i, i + 2);
-      i += 2;
-      if (i >= text.length) { el.textContent = text; clearInterval(iv); onDone?.(); }
-    }, 1);
+  // Scroll-like opening: the panel grows downward without moving its content.
+  const UNROLL_MS = 1100;
+  const REVEAL_PADDING = 8; // pixels of white space below each element
+  function unrollPage() {
+    const page = $('page');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      page.classList.add('visible');
+      return;
+    }
+    const pending = new Set(page.querySelectorAll(
+      'h1, #page > p, .tile-visual, .tile-progress, .tile-caption, footer p, footer li'
+    ));
+    pending.forEach(el => el.classList.add('reveal-waiting'));
+    page.classList.add('unrolling', 'visible');
+    let start;
+    function step(now) {
+      if (start === undefined) start = now;
+      const t = Math.min(1, (now - start) / UNROLL_MS);
+      // Smooth acceleration/deceleration, without bouncing or overshoot.
+      const progress = t * t * (3 - 2 * t);
+      const rect = page.getBoundingClientRect();
+      const edge = rect.top + rect.height * progress;
+      page.style.clipPath = `inset(0 0 ${(1 - progress) * 100}% 0)`;
+      for (const el of pending) {
+        if (el.getBoundingClientRect().bottom + REVEAL_PADDING <= edge || t === 1) {
+          el.classList.remove('reveal-waiting');
+          pending.delete(el);
+        }
+      }
+      if (t < 1) requestAnimationFrame(step);
+      else {
+        page.classList.remove('unrolling');
+        page.style.removeProperty('clip-path');
+      }
+    }
+    requestAnimationFrame(step);
   }
-
-  // ── intro: click anywhere to enter ───────────────────────────
-  const introEl    = document.getElementById('intro');
-  const pageEl     = document.getElementById('page');
-  const h1El       = document.querySelector('h1');
-  const bioIntroEl = document.getElementById('bio-intro');
-  const bioTextEl  = document.getElementById('bio-text');
-
-  introEl.addEventListener('click', function handler() {
-    introEl.removeEventListener('click', handler);
-    introEl.classList.add('gone');
-    pageEl.classList.add('visible');
-
-    setTimeout(() => {
-      typewrite(h1El);
-
-      typewriteP(bioIntroEl, BIO_INTRO, () => {
-        const photo = document.getElementById('bio-photo');
-        if (photo) photo.classList.add('visible');
-
-        setTimeout(() => {
-          typewriteP(bioTextEl, BIO_TEXT, () => {
-            document.querySelectorAll('.nav-btn').forEach((btn, i) => {
-              setTimeout(() => btn.classList.add('visible'), i * 150);
-            });
-          });
-        }, 200);
-      });
-
-      if (window.unlockAudio) unlockAudio();
-      if (window.bgAudioSetSection) bgAudioSetSection('home');
-    }, 620);
-  });
-
-  // h2 typewriter on scroll
-  const obs = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) typewrite(e.target); });
-  }, {threshold: 0.1});
-  document.querySelectorAll('h2').forEach(el => obs.observe(el));
+  $('intro').addEventListener('click',()=>{
+    $('intro').classList.add('gone');
+    unrollPage();
+    unlockSound();
+    states.forEach(s=>s.videos.forEach(safePlay));
+  },{once:true});
 </script>
+
 
 </div>
 
@@ -448,126 +362,16 @@ const CONTACT_NOTE = "...or just send me a DM on instagram=)";
     frame++; requestAnimationFrame(draw);
   })();
 </script>
-<script>
-  // ── background audio ──────────────────────────────────────────
-  // ↓↓↓ PUT YOUR AUDIO FILENAME HERE (file must be in the same folder as index.html) ↓↓↓
-  const BG_AUDIO_FILE = "background.mp3";
-  // ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑
 
-  const SECTIONS_WITH_AUDIO = ['home', 'kontakt'];
-  const FADE_IN_S   = 3;     // initial fade in seconds
-  const FADE_MUT_S  = 0.5;   // mute/unmute fade seconds
-  const CROSSFADE_S = 5;     // crossfade loop seconds
-
-  let muted      = false;
-  let audioReady = false;
-  let audioLive  = false;
-  let audioWants = true;
-  let activeSrc  = null, activeFade = null;
-  let nextSrc    = null, nextFade   = null;
-  let loopTimer  = null;
-  let bufferData = null;
-
-  const ctx      = new (window.AudioContext || window.webkitAudioContext)();
-  // Master mute node — sits between all sources and destination
-  const muteGain = ctx.createGain();
-  muteGain.gain.setValueAtTime(1, ctx.currentTime);
-  muteGain.connect(ctx.destination);
-
-  fetch(BG_AUDIO_FILE)
-    .then(r => { if (!r.ok) throw new Error(`Not found: ${BG_AUDIO_FILE}`); return r.arrayBuffer(); })
-    .then(arr => ctx.decodeAudioData(arr))
-    .then(buf => { bufferData = buf; audioReady = true; if (audioLive && audioWants) startLoop(); })
-    .catch(err => console.warn('Background audio:', err));
-
-  // Make a source with its own fade gain → muteGain → destination
-  function makeSource() {
-    const src  = ctx.createBufferSource();
-    const fade = ctx.createGain();
-    src.buffer = bufferData;
-    src.connect(fade);
-    fade.connect(muteGain);
-    // Start at near-zero (not 0) to avoid click
-    fade.gain.setValueAtTime(0.0001, ctx.currentTime);
-    src.start();
-    return { src, fade };
-  }
-
-  function startLoop() {
-    if (!bufferData || !audioLive) return;
-    const dur = bufferData.duration;
-
-    const a = makeSource();
-    activeSrc = a.src; activeFade = a.fade;
-
-    // Smooth exponential fade in — no click because we start from 0.0001
-    activeFade.gain.exponentialRampToValueAtTime(1, ctx.currentTime + FADE_IN_S);
-
-    function scheduleNext() {
-      loopTimer = setTimeout(() => {
-        // Fade out current
-        activeFade.gain.linearRampToValueAtTime(0.0001, ctx.currentTime + CROSSFADE_S);
-        // Start next and fade in
-        const b = makeSource();
-        nextSrc = b.src; nextFade = b.fade;
-        nextFade.gain.exponentialRampToValueAtTime(1, ctx.currentTime + CROSSFADE_S);
-        setTimeout(() => {
-          try { activeSrc.stop(); } catch(e) {}
-          activeSrc = nextSrc; activeFade = nextFade;
-          nextSrc = nextFade = null;
-          scheduleNext();
-        }, CROSSFADE_S * 1000);
-      }, (dur - CROSSFADE_S) * 1000);
-    }
-    scheduleNext();
-  }
-
-  function stopLoop() {
-    clearTimeout(loopTimer);
-    const t = ctx.currentTime;
-    [activeFade, nextFade].forEach(g => {
-      if (g) { g.gain.cancelScheduledValues(t); g.gain.linearRampToValueAtTime(0.0001, t + FADE_MUT_S); }
-    });
-    setTimeout(() => {
-      [activeSrc, nextSrc].forEach(s => { try { s?.stop(); } catch(e) {} });
-      activeSrc = activeFade = nextSrc = nextFade = null;
-    }, (FADE_MUT_S + 0.1) * 1000);
-  }
-
-  window.bgAudioSetSection = id => {
-    audioWants = SECTIONS_WITH_AUDIO.includes(id);
-    if (audioWants && !activeSrc && audioLive && audioReady) startLoop();
-    else if (!audioWants && activeSrc) stopLoop();
-  };
-
-  window.unlockAudio = () => {
-    if (audioLive) return;
-    audioLive = true;
-    ctx.resume().then(() => { if (audioWants && audioReady) startLoop(); });
-  };
-
-  const SVG_ON  = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="currentColor"><rect x="1" y="6" width="4" height="6"/><polygon points="5,6 10,2 10,16 5,12"/><path d="M12 5 Q15 9 12 13" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M13.5 3 Q18 9 13.5 15" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>`;
-  const SVG_OFF = `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="currentColor"><rect x="1" y="6" width="4" height="6"/><polygon points="5,6 10,2 10,16 5,12"/><line x1="12" y1="5" x2="17" y2="13" stroke="currentColor" stroke-width="2"/><line x1="17" y1="5" x2="12" y2="13" stroke="currentColor" stroke-width="2"/></svg>`;
-
-  document.body.insertAdjacentHTML('beforeend', `<button id="speaker-btn" title="toggle sound">${SVG_ON}</button>`);
-  document.getElementById('speaker-btn').onclick = () => {
-    muted = !muted;
-    document.getElementById('speaker-btn').innerHTML = muted ? SVG_OFF : SVG_ON;
-    const t = ctx.currentTime;
-    muteGain.gain.cancelScheduledValues(t);
-    muteGain.gain.setValueAtTime(muteGain.gain.value, t);
-    muteGain.gain.linearRampToValueAtTime(muted ? 0 : 1, t + FADE_MUT_S);
-  };
-</script>
 
 <script>
-  // ── star cursor trail ─────────────────────────────────────────
+  // ── treble clef cursor trail ─────────────────────────────────────────
   document.addEventListener('mousemove', e => {
     const el = document.createElement('span');
-    el.textContent = '★';
-    const size  = 10 + Math.random() * 14;
+    el.className = 'clef-trail';
+    const size  = 14 + Math.random() * 18;
     const angle = (Math.random() - 0.5) * 40;
-    el.style.cssText = `position:fixed;left:${e.clientX - size/2}px;top:${e.clientY - size/2}px;font-size:${size}px;line-height:1;color:#000;pointer-events:none;z-index:9999;transform:rotate(${angle}deg);transition:opacity 0.5s ease,transform 0.5s ease;opacity:1`;
+    el.style.cssText = `position:fixed;left:${e.clientX - size/2}px;top:${e.clientY - size/2}px;width:${size*0.75}px;height:${size}px;pointer-events:none;z-index:9999;transform:rotate(${angle}deg);transition:opacity 0.5s ease,transform 0.5s ease;opacity:1`;
     document.body.appendChild(el);
     requestAnimationFrame(() => {
       el.style.opacity = '0';
