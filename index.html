@@ -81,6 +81,7 @@ const CURRENTLY = "technikkunsttechnikkunsttechnikkunsttechnikkunsttechnikkunstt
 const BIO_INTRO = `hola, welcome. here you will find notable projects i am involved in.`;
 // Add projects below. Optional cover: "your-cover.jpg" for audio/link tiles.
 // For several audio files, list them in media in playback order.
+// For a link, optional linkLabel sets the clickable text separately from the project title.
 const PORTFOLIO = [
   { type:"video", title:"i need some patience", date:"2026", description:"a performance, for à suivre #48. live vocals over audiovisual composition.", file:"I NEED SOME PATIENCE perf dok.mov" },
   { type:"image", title:"mimic", date:"2026", description:"a homemade controller, to use midi while holding a mic. 3d print and esp32-c3.", file:"MiMiCpic.jpeg" },
@@ -100,8 +101,8 @@ const PORTFOLIO = [
             { type:"audio",  file:"Female Music Special 2024dropper111 copy.mp3" },
             ]},
   { cover:"", title:"caiiese.live", date:"2026", description:"this website's front- and back end." },
-  { type:"link", cover:"", title:"sound memory", date:"2024", description:"a way to pass the time, for fun. made with scratch.", url:"https://scratch.mit.edu/projects/977123436", title:"sound memory" },
-  { type:"link", cover:"", title:"2parent", date:"2026", description:"electro acoustic noise duo with finja kejo ", url:"https://linktr.ee/2parent", title:"linktree" }
+  { type:"link", cover:"", title:"sound memory", date:"2024", description:"a way to pass the time, for fun. made with scratch.", url:"https://scratch.mit.edu/projects/977123436", linkLabel:"sound memory" },
+  { type:"link", cover:"", title:"2parent", date:"2026", description:"electro acoustic noise duo with finja kejo ", url:"https://linktr.ee/2parent", linkLabel:"linktree" }
   // Single:  { type:"audio/video/image/link", title:"", date:"2025", description:"", file:"" }
   // Multi:   { title:"", date:"2025", description:"", media:[
   //             { type:"image", file:"photo.jpg" },
@@ -206,14 +207,34 @@ const FOOTER_NOTE = "...or just send me a dm on instagram=)";
     if (!visualHTML) visualHTML = `<div class="placeholder">${audioFiles.length?'audio':links.length?'link':'project'}</div>`;
     tile.innerHTML = `<div class="tile-visual" tabindex="0" aria-label="${escapeHTML(project.title)}" aria-expanded="false">
       <div class="tile-media">${visualHTML}</div>
-      <div class="tile-description"><p>${description}</p>${links.map(m=>`<a href="${escapeHTML(m.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(m.title || 'open link')} ↗</a>`).join('')}</div>
-      </div>${audioFiles.length ? '<input class="tile-progress" type="range" min="0" max="1" step="any" value="0" aria-label="seek across audio playlist" disabled>' : ''}
+      <div class="tile-description"><p>${description}</p>${links.map(m=>`<a href="${escapeHTML(m.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(m.linkLabel || m.title || 'open link')} ↗</a>`).join('')}</div>
+      </div>${visuals.filter(m=>m.type==='video').map((m,i)=>`<input class="tile-progress video-progress" type="range" min="0" max="1" step="any" value="0" aria-label="seek video ${i+1}" disabled>`).join('')}${audioFiles.length ? '<input class="tile-progress audio-progress" type="range" min="0" max="1" step="any" value="0" aria-label="seek across audio playlist" disabled>' : ''}
       <p class="tile-caption">${escapeHTML(project.title)}${project.date ? ', '+escapeHTML(project.date) : ''}</p>`;
     $('gallery').append(tile);
     const visual = tile.querySelector('.tile-visual');
     const videos = [...tile.querySelectorAll('video')];
     const tracks = audioFiles.map(m=>{ const a=new Audio(); a.preload='metadata'; a.src=m.file; a.muted=true; return a; });
-    const bar = tile.querySelector('.tile-progress');
+    const bar = tile.querySelector('.audio-progress');
+    // Video seeking is independent of the tile click cycle and sound focus.
+    const videoBars = [...tile.querySelectorAll('.video-progress')];
+    videos.forEach((video,i)=>{
+      const slider=videoBars[i];
+      function updateVideoBar() {
+        const duration=video.duration;
+        const ready=Number.isFinite(duration) && duration>0;
+        slider.disabled=!ready;
+        slider.max=ready ? duration : 1;
+        const time=ready ? Math.min(video.currentTime,duration) : 0;
+        slider.value=time;
+        slider.style.setProperty('--progress',`${ready ? 100*time/duration : 0}%`);
+      }
+      ['loadedmetadata','durationchange','timeupdate','seeked','emptied'].forEach(event=>video.addEventListener(event,updateVideoBar));
+      slider.addEventListener('input',()=>{
+        if (!slider.disabled) video.currentTime=Number(slider.value);
+        updateVideoBar();
+      });
+      updateVideoBar();
+    });
     const state = {tile,visual,videos,tracks,elements:[...videos,...tracks],gain:null,index:0,started:false,finished:false};
     states.push(state);
     const durations = () => tracks.map(a=>Number.isFinite(a.duration) && a.duration>0 ? a.duration : 0);
@@ -253,7 +274,20 @@ const FOOTER_NOTE = "...or just send me a dm on instagram=)";
       updateBar();
     });
     function activate() {
-      if (state.elements.length && (audible!==state || state.finished || !state.started)) {
+      // Closing a description always restores the media, even if another tile
+      // took sound focus or the audio playlist ended while it was open.
+      if (tile.classList.contains('open')) {
+        toggleDescription(state);
+        return;
+      }
+      // Static images and links have an unconditional two-state cycle.
+      if (!state.elements.length) {
+        toggleDescription(state);
+        return;
+      }
+      // A visible, silent/finished media tile first takes sound focus.
+      // If it is already audible, the next click opens the description.
+      if (audible!==state || state.finished || !state.started) {
         focusSound(state);
         videos.forEach(safePlay);
         if(tracks.length) {
