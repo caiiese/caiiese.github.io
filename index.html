@@ -37,7 +37,7 @@
   #page.visible { visibility: visible; }
   #page.unrolling { clip-path: inset(0 0 100% 0); }
   #page.unrolling .reveal-waiting { visibility: hidden; }
-  h1 { font-size: calc(1em + 2pt); font-weight: normal; line-height: 1.1; margin: 0 0 10px; }
+  h1 { font-size: calc(1em + 4pt); font-weight: normal; line-height: 1.1; margin: 0 0 10px; }
   p { margin: 0 0 6px; }
   a { color: #000; }
   /* Row-major layout: flexible tile widths, never reorder the projects. */
@@ -332,8 +332,8 @@ const FOOTER_NOTE = "...or just send me a dm on instagram=)";
   if (CURRENTLY) {
     // Clockwise: top → right → bottom → left, with no gap at the seam.
     const TICKER_SPEED = 72; // CSS pixels per second
-    const TICKER_FONT_SIZE = 10;
-    const TICKER_THICKNESS = 12;
+    const TICKER_FONT_SIZE = 12;
+    const TICKER_THICKNESS = 14;
     const ticker = document.createElement('canvas');
     ticker.id = 'currently';
     ticker.setAttribute('aria-hidden', 'true');
