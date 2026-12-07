@@ -42,7 +42,7 @@
   a { color: #000; }
   /* Row-major layout: flexible tile widths, never reorder the projects. */
   #gallery { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: flex-start; gap: 12px; margin: 12px 0 24px; }
-  .tile { --tile-width: 333px; flex: 1 1 var(--tile-width); min-width: min(190px, 100%); max-width: 100%; margin: 0; }
+  .tile { --tile-width: 166px; flex: 1 1 var(--tile-width); min-width: min(95px, 100%); max-width: min(325px, 100%); margin: 0; }
   .tile-visual { position: relative; border: 1px solid #000; overflow: hidden; background: #fff; }
   .tile-media img, .tile-media video { display: block; width: 100%; height: auto; margin: 0; }
   .tile-media > * + * { border-top: 1px solid #000; }
@@ -187,9 +187,9 @@ const FOOTER_NOTE = "...or just send me a dm on instagram=)";
 
   // Determine tile width from the intrinsic aspect ratio, not the file's byte size.
   // Stacked media count as one tile. All media retain their original proportions.
-  const TILE_TARGET_HEIGHT = 250;
-  const TILE_MIN_WIDTH = 190;
-  const TILE_MAX_WIDTH = 650;
+  const TILE_TARGET_HEIGHT = 125;
+  const TILE_MIN_WIDTH = 95;
+  const TILE_MAX_WIDTH = 325;
   function sizeTile(tile) {
     const elements = [...tile.querySelectorAll('.tile-media img, .tile-media video')];
     function updateWidth() {
